@@ -1,6 +1,6 @@
 /* ============================================================
    SIMULASI PECAHKAN GELAS – RESONANSI (750 Hz)
-   physics.js (FINAL)
+   physics.js (FINAL + SOUND EFFECT)
    ============================================================ */
 
 let audioCtx, analyser, mic, dataArray, fftArray;
@@ -8,6 +8,10 @@ let isRecording = false;
 
 let targetFreq = 750;     // frekuensi resonansi baru
 let score = 0;
+
+// ★ Tambah audio gelas pecah
+const breakSound = new Audio("gelas_pecah.mp3");
+breakSound.volume = 0.7;
 
 // -------------------------
 // ELEMENT HTML
@@ -91,12 +95,19 @@ function draw() {
     // ---- Animasi getaran
     glass.style.transform = `scale(${1 + rms * 0.25})`;
 
-    // ---- GLASS BREAK CHECK ----
+    // ============================================================
+    //                 GLASS BREAK CHECK
+    // ============================================================
     if (Math.abs(freq - targetFreq) < 10 && rms > 0.15) {
 
         score++;
         document.getElementById("score").textContent = score;
 
+        // ★ MAININ SUARA
+        breakSound.currentTime = 0;  
+        breakSound.play();
+
+        // animasi pecah
         glass.style.display = "none";
         broken.style.display = "block";
 

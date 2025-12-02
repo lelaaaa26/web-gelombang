@@ -37,22 +37,19 @@ document.getElementById("toSimResult").onclick = () => {
 ========================== */
 
 const quiz = [
-  { soal:"Frekuensi 2× lipat → periode menjadi…", opsi:["Tetap","2×","1/2"], jawaban:2, pemb:"T = 1/f sehingga frekuensi naik → periode turun."},
-  { soal:"Jika amplitudo naik → intensitas…", opsi:["Tetap","Naik","Turun"], jawaban:1, pemb:"I ∝ A² sehingga amplitudo naik → intensitas naik."},
-
-  { soal:"Bunyi dapat merambat di ruang hampa.", opsi:["Benar","Salah"], jawaban:1, pemb:"Suara butuh medium."},
-  { soal:"Cahaya termasuk gelombang…", opsi:["Mekanik","Transversal"], jawaban:1, pemb:"Cahaya = elektromagnetik & transversal."},
-
+  { soal:" Berikut ini merupakan pernyataan yang benar mengenai bunyi, kecuali .....", opsi:["Bunyi merupakan gelombang longitudinal","Bunyi merupakan gelombang mekanik","Mengalami polarisasi"], jawaban:2, pemb:"-"},
+  { soal:"Pada malam hari bunyi petir terdengar lebih keras dari pada siang hari, hal ini terjadi karena adanya.....", opsi:["Pemantulan gelombang bunyi"," Pembiasan gelombang bunyi"," Pelenturan gelombang bunyi"], jawaban:1, pemb:"-"},
+  { soal:"Perbedaan antara gema dan gaung terletak pada.....", opsi:["Kelengkapan kata yang terdengar"," Jarak sumber suara dengan pendengar","Jarak sumber suara dengan penghalang"], jawaban:2, pemb:"-"},
+  { soal:"Sifat dari gelombang ultrasonik yang digunakan dalam pemeriksaan organ tubuh dengan alat ultrasonografi (USG) adalah sifat.....", opsi:[" Interferensi"," Refleksi"], jawaban:1, pemb:"-"},
   { soal:"λ = 2 m, f = 200 Hz. Cepat rambat?", opsi:["200 m/s","400 m/s","100 m/s"], jawaban:1, pemb:"v = fλ = 200×2 = 400 m/s."},
   { soal:"f = 500 Hz → periode?", opsi:["0.5 s","0.02 s","0.002 s"], jawaban:2, pemb:"T = 1/500 = 0.002 s."},
 
-  { soal:"Resonansi terjadi saat…", opsi:["Frekuensi sama","Amplitudo sama"], jawaban:0, pemb:"Frekuensi harus SAMA."},
-  { soal:"Gelas pecah jika…", opsi:["Suara kecil","Frekuensi cocok"], jawaban:1, pemb:"Resonansi = frekuensi cocok."},
+  { soal:" Dua pipa organa terbuka, pipa A dan pipa B ditiup secara bersamaan. Ternyata suara nada dasar pipa organa A sama dengan pipa organa B. Maka, pernyataan berikut yang benar adalah.....", opsi:[" Panjang pipa organa A dua kali dari pipa organa B","Panjang pipa organa B tiga kali dari pipa organa A"], jawaban:1, pemb:""},
+  { soal:"Seutas dawai mempunyai panjang 90 cm menghasilkan nada dasar sebesar 50 Hz. Berapa panjang gelombang dawai yang dihasilkan......", opsi:["2 m","1.6 m","1.8 m"], jawaban:2, pemb:"-"},
 
-  { soal:"Grafik amplitudo puncak menunjukkan…", opsi:["Resonansi","Energi nol"], jawaban:0, pemb:"Puncak amplitude = resonansi."},
+  { soal:"Taraf intensitas percakapan antara Anna dan Elsa di dalam suatu ruangan. adalah 35 dB. Jika terdapat 20 orang lainnya sedang bercakap-cakap di ruangan yang sama, taraf intensitas yang dihasilkan menjadi.....", opsi:["35 dB","40 dB", "45 dB"], jawaban:2, pemb:""},
 
-  { soal:"Garpu tala identik akan…", opsi:["Diam","Ikut bergetar"], jawaban:1, pemb:"Resonansi antar garpu tala."},
-  { soal:"Mode lebih tinggi → panjang kolom udara…", opsi:["Lebih panjang","Lebih pendek"], jawaban:1, pemb:"Frekuensi naik → λ turun → L turun."}  
+  { soal:"  Berikut ini adalah persamaan simpangan gelombang berjalan: y = 10 sinn (0,4t – 0,5x). Periode gelombangnya adalah...", opsi:["10","5","0,2"], jawaban:1, pemb:"."},
 ];
 
 
